@@ -1,0 +1,238 @@
+Country,Year,Type Of Bank,Additional Info,"Loans Issued (UOM:INR(IndianRupees)), Scaling Factor:10000000","Loans Outstanding (UOM:INR(IndianRupees)), Scaling Factor:10000000"
+India,"Financial Year (Apr - Mar), 2024",Co-operatives,Provisional,240045,272985
+India,"Financial Year (Apr - Mar), 2024",RRBs,Provisional,307093,345308
+India,"Financial Year (Apr - Mar), 2024",SCBs,Provisional,2322118,2958192
+India,"Financial Year (Apr - Mar), 2024","Total (Cooperatives, SCBs, RRBs)",Provisional,2869256,3576485
+India,"Financial Year (Apr - Mar), 2023",Co-operatives,,242008,265418
+India,"Financial Year (Apr - Mar), 2023",RRBs,,282878,319881
+India,"Financial Year (Apr - Mar), 2023",SCBs,,2023749,2759868
+India,"Financial Year (Apr - Mar), 2023","Total (Cooperatives, SCBs, RRBs)",,2548635,3345167
+India,"Financial Year (Apr - Mar), 2022",Co-operatives,,236349,252550
+India,"Financial Year (Apr - Mar), 2022",RRBs,,242286,286648
+India,"Financial Year (Apr - Mar), 2022",SCBs,,1676529,2348920
+India,"Financial Year (Apr - Mar), 2022","Total (Cooperatives, SCBs, RRBs)",,2155163,2888119
+India,"Financial Year (Apr - Mar), 2021",Co-operatives,,243220,230604
+India,"Financial Year (Apr - Mar), 2021",RRBs,,204180,257174
+India,"Financial Year (Apr - Mar), 2021",SCBs,,1415964,2024117
+India,"Financial Year (Apr - Mar), 2021","Total (Cooperatives, SCBs, RRBs)",,1863363,2511895
+India,"Financial Year (Apr - Mar), 2020",Co-operatives,,190682,200615
+India,"Financial Year (Apr - Mar), 2020",RRBs,,190012,234786
+India,"Financial Year (Apr - Mar), 2020",SCBs,,1194704,1842028
+India,"Financial Year (Apr - Mar), 2020","Total (Cooperatives, SCBs, RRBs)",,1575398,2277428
+India,"Financial Year (Apr - Mar), 2019",Co-operatives,,157367,187262
+India,"Financial Year (Apr - Mar), 2019",RRBs,,165326,208841
+India,"Financial Year (Apr - Mar), 2019",SCBs,,1070036,1012858
+India,"Financial Year (Apr - Mar), 2019","Total (Cooperatives, SCBs, RRBs)",,1392729,1408961
+India,"Financial Year (Apr - Mar), 2018",Co-operatives,,152340,178820
+India,"Financial Year (Apr - Mar), 2018",RRBs,,149667,197432
+India,"Financial Year (Apr - Mar), 2018",SCBs,,954823,995114
+India,"Financial Year (Apr - Mar), 2018","Total (Cooperatives, SCBs, RRBs)",,1256830,1371365
+India,"Financial Year (Apr - Mar), 2017",Co-operatives,,150321,184396
+India,"Financial Year (Apr - Mar), 2017",RRBs,,141216,171301
+India,"Financial Year (Apr - Mar), 2017",SCBs,,871080,924084
+India,"Financial Year (Apr - Mar), 2017","Total (Cooperatives, SCBs, RRBs)",,1162617,1279781
+India,"Financial Year (Apr - Mar), 2016",Co-operatives,,142758,226698
+India,"Financial Year (Apr - Mar), 2016",RRBs,,123216,153416
+India,"Financial Year (Apr - Mar), 2016",SCBs,,799781,668109
+India,"Financial Year (Apr - Mar), 2016","Total (Cooperatives, SCBs, RRBs)",,1065755,1048223
+India,"Financial Year (Apr - Mar), 2015",Co-operatives,,153295,156121
+India,"Financial Year (Apr - Mar), 2015",RRBs,,119261,133401
+India,"Financial Year (Apr - Mar), 2015",SCBs,,642954,814841
+India,"Financial Year (Apr - Mar), 2015","Total (Cooperatives, SCBs, RRBs)",,915510,1104363
+India,"Financial Year (Apr - Mar), 2014",Co-operatives,,138470,154287
+India,"Financial Year (Apr - Mar), 2014",RRBs,,102483,112604
+India,"Financial Year (Apr - Mar), 2014",SCBs,,604376,683969
+India,"Financial Year (Apr - Mar), 2014","Total (Cooperatives, SCBs, RRBs)",,845329,950860
+India,"Financial Year (Apr - Mar), 2013",Co-operatives,,119964,135245
+India,"Financial Year (Apr - Mar), 2013",RRBs,,82653,98207
+India,"Financial Year (Apr - Mar), 2013",SCBs,,527506,503532
+India,"Financial Year (Apr - Mar), 2013","Total (Cooperatives, SCBs, RRBs)",,730123,736984
+India,"Financial Year (Apr - Mar), 2012",Co-operatives,,111203,119775
+India,"Financial Year (Apr - Mar), 2012",RRBs,,63681,79500
+India,"Financial Year (Apr - Mar), 2012",SCBs,,484499,522478
+India,"Financial Year (Apr - Mar), 2012","Total (Cooperatives, SCBs, RRBs)",,659383,721753
+India,"Financial Year (Apr - Mar), 2011",Co-operatives,,87963,92458
+India,"Financial Year (Apr - Mar), 2011",RRBs,,54450,70385
+India,"Financial Year (Apr - Mar), 2011",SCBs,,312877,443298
+India,"Financial Year (Apr - Mar), 2011","Total (Cooperatives, SCBs, RRBs)",,455290,606141
+India,"Financial Year (Apr - Mar), 2010",Co-operatives,,78121,76674
+India,"Financial Year (Apr - Mar), 2010",RRBs,,43965,55067
+India,"Financial Year (Apr - Mar), 2010",SCBs,,222792,357584
+India,"Financial Year (Apr - Mar), 2010","Total (Cooperatives, SCBs, RRBs)",,344878,489325
+India,"Financial Year (Apr - Mar), 2009",Co-operatives,,63497,59791
+India,"Financial Year (Apr - Mar), 2009",RRBs,,34640,46282
+India,"Financial Year (Apr - Mar), 2009",SCBs,,188253,315436
+India,"Financial Year (Apr - Mar), 2009","Total (Cooperatives, SCBs, RRBs)",,286390,421509
+India,"Financial Year (Apr - Mar), 2008",Co-operatives,,58787,64045
+India,"Financial Year (Apr - Mar), 2008",RRBs,,26499,37367
+India,"Financial Year (Apr - Mar), 2008",SCBs,,160690,256119
+India,"Financial Year (Apr - Mar), 2008","Total (Cooperatives, SCBs, RRBs)",,245976,357531
+India,"Financial Year (Apr - Mar), 2007",Co-operatives,,57643,65666
+India,"Financial Year (Apr - Mar), 2007",RRBs,,23838,33216
+India,"Financial Year (Apr - Mar), 2007",SCBs,,113472,202796
+India,"Financial Year (Apr - Mar), 2007","Total (Cooperatives, SCBs, RRBs)",,194953,301678
+India,"Financial Year (Apr - Mar), 2006",Co-operatives,,54019,89443
+India,"Financial Year (Apr - Mar), 2006",RRBs,,20228,27452
+India,"Financial Year (Apr - Mar), 2006",SCBs,,115266,169018
+India,"Financial Year (Apr - Mar), 2006","Total (Cooperatives, SCBs, RRBs)",,189513,285913
+India,"Financial Year (Apr - Mar), 2005",Co-operatives,,48123,82327
+India,"Financial Year (Apr - Mar), 2005",RRBs,,15300,21510
+India,"Financial Year (Apr - Mar), 2005",SCBs,,80599,135603
+India,"Financial Year (Apr - Mar), 2005","Total (Cooperatives, SCBs, RRBs)",,144021,239439
+India,"Financial Year (Apr - Mar), 2004",Co-operatives,,45009,78822
+India,"Financial Year (Apr - Mar), 2004",RRBs,,11927,16709
+India,"Financial Year (Apr - Mar), 2004",SCBs,,48367,95519
+India,"Financial Year (Apr - Mar), 2004","Total (Cooperatives, SCBs, RRBs)",,105303,191050
+India,"Financial Year (Apr - Mar), 2003",Co-operatives,,40049,71403
+India,"Financial Year (Apr - Mar), 2003",RRBs,,7175,11721
+India,"Financial Year (Apr - Mar), 2003",SCBs,,36203,68103
+India,"Financial Year (Apr - Mar), 2003","Total (Cooperatives, SCBs, RRBs)",,83427,151228
+India,"Financial Year (Apr - Mar), 2002",Co-operatives,,34040,59064
+India,"Financial Year (Apr - Mar), 2002",RRBs,,5879,10261
+India,"Financial Year (Apr - Mar), 2002",SCBs,,25256,53804
+India,"Financial Year (Apr - Mar), 2002","Total (Cooperatives, SCBs, RRBs)",,65175,123129
+India,"Financial Year (Apr - Mar), 2001",Co-operatives,,30569,52110
+India,"Financial Year (Apr - Mar), 2001",RRBs,,4546,8286
+India,"Financial Year (Apr - Mar), 2001",SCBs,,18638,45106
+India,"Financial Year (Apr - Mar), 2001","Total (Cooperatives, SCBs, RRBs)",,53753,105502
+India,"Financial Year (Apr - Mar), 2000",Co-operatives,,27295,46135
+India,"Financial Year (Apr - Mar), 2000",RRBs,,3966,7249
+India,"Financial Year (Apr - Mar), 2000",SCBs,,16440,38270
+India,"Financial Year (Apr - Mar), 2000","Total (Cooperatives, SCBs, RRBs)",,47701,91654
+India,"Financial Year (Apr - Mar), 1999",Co-operatives,,25678,41950
+India,"Financial Year (Apr - Mar), 1999",RRBs,,2985,5991
+India,"Financial Year (Apr - Mar), 1999",SCBs,,16350,33442
+India,"Financial Year (Apr - Mar), 1999","Total (Cooperatives, SCBs, RRBs)",,45013,81383
+India,"Financial Year (Apr - Mar), 1998",Co-operatives,,15099,22199
+India,"Financial Year (Apr - Mar), 1998",RRBs,,2515,5389
+India,"Financial Year (Apr - Mar), 1998",SCBs,,14663,29819
+India,"Financial Year (Apr - Mar), 1998","Total (Cooperatives, SCBs, RRBs)",,32277,57408
+India,"Financial Year (Apr - Mar), 1997",Co-operatives,,14159,21390
+India,"Financial Year (Apr - Mar), 1997",RRBs,,2103,4683
+India,"Financial Year (Apr - Mar), 1997",SCBs,,11537,28445
+India,"Financial Year (Apr - Mar), 1997","Total (Cooperatives, SCBs, RRBs)",,27798,54518
+India,"Financial Year (Apr - Mar), 1996",Co-operatives,,13254,20556
+India,"Financial Year (Apr - Mar), 1996",RRBs,,1748,4038
+India,"Financial Year (Apr - Mar), 1996",SCBs,,10675,26327
+India,"Financial Year (Apr - Mar), 1996","Total (Cooperatives, SCBs, RRBs)",,25677,50921
+India,"Financial Year (Apr - Mar), 1995",Co-operatives,,12483,19126
+India,"Financial Year (Apr - Mar), 1995",RRBs,,1381,3467
+India,"Financial Year (Apr - Mar), 1995",SCBs,,9274,23427
+India,"Financial Year (Apr - Mar), 1995","Total (Cooperatives, SCBs, RRBs)",,23138,46020
+India,"Financial Year (Apr - Mar), 1994",Co-operatives,,9876,16810
+India,"Financial Year (Apr - Mar), 1994",RRBs,,1083,3009
+India,"Financial Year (Apr - Mar), 1994",SCBs,,7408,20920
+India,"Financial Year (Apr - Mar), 1994","Total (Cooperatives, SCBs, RRBs)",,18366,40738
+India,"Financial Year (Apr - Mar), 1993",Co-operatives,,8484,15316
+India,"Financial Year (Apr - Mar), 1993",RRBs,,752,2560
+India,"Financial Year (Apr - Mar), 1993",SCBs,,5400,19113
+India,"Financial Year (Apr - Mar), 1993","Total (Cooperatives, SCBs, RRBs)",,14636,36988
+India,"Financial Year (Apr - Mar), 1992",Co-operatives,,6484,13769
+India,"Financial Year (Apr - Mar), 1992",RRBs,,698,2206
+India,"Financial Year (Apr - Mar), 1992",SCBs,,4960,18288
+India,"Financial Year (Apr - Mar), 1992","Total (Cooperatives, SCBs, RRBs)",,12141,34263
+India,"Financial Year (Apr - Mar), 1991",Co-operatives,,5797,12176
+India,"Financial Year (Apr - Mar), 1991",RRBs,,596,1984
+India,"Financial Year (Apr - Mar), 1991",SCBs,,4806,16981
+India,"Financial Year (Apr - Mar), 1991","Total (Cooperatives, SCBs, RRBs)",,11199,31142
+India,"Financial Year (Apr - Mar), 1990",Co-operatives,,4819,10531
+India,"Financial Year (Apr - Mar), 1990",RRBs,,335,1753
+India,"Financial Year (Apr - Mar), 1990",SCBs,,4676,17032
+India,"Financial Year (Apr - Mar), 1990","Total (Cooperatives, SCBs, RRBs)",,9829,29316
+India,"Financial Year (Apr - Mar), 1989",Co-operatives,,5407,10566
+India,"Financial Year (Apr - Mar), 1989",RRBs,,647,1838
+India,"Financial Year (Apr - Mar), 1989",SCBs,,4282,15283
+India,"Financial Year (Apr - Mar), 1989","Total (Cooperatives, SCBs, RRBs)",,10336,27687
+India,"Financial Year (Apr - Mar), 1988",Co-operatives,,4873,9408
+India,"Financial Year (Apr - Mar), 1988",RRBs,,420,1552
+India,"Financial Year (Apr - Mar), 1988",SCBs,,3813,12840
+India,"Financial Year (Apr - Mar), 1988","Total (Cooperatives, SCBs, RRBs)",,9106,23800
+India,"Financial Year (Apr - Mar), 1987",Cooperatives,,4710,8347
+India,"Financial Year (Apr - Mar), 1987",RRBs,,483,1313
+India,"Financial Year (Apr - Mar), 1987",SCBs,,3526,11424
+India,"Financial Year (Apr - Mar), 1987","Total(Cooperatives,RRBs,SCBs)",,8720,21084
+India,"Financial Year (Apr - Mar), 1986",Cooperatives,,3701,7465
+India,"Financial Year (Apr - Mar), 1986",RRBs,,477,1061
+India,"Financial Year (Apr - Mar), 1986",SCBs,,3332,9355
+India,"Financial Year (Apr - Mar), 1986",State Governments,,210,
+India,"Financial Year (Apr - Mar), 1986","Total(Cooperatives,State Governments,RRBs,SCBs)",,7720,17881
+India,"Financial Year (Apr - Mar), 1985",Cooperatives,,3674,6947
+India,"Financial Year (Apr - Mar), 1985",RRBs,,402,871
+India,"Financial Year (Apr - Mar), 1985",SCBs,,2729,8416
+India,"Financial Year (Apr - Mar), 1985",State Governments,,354,
+India,"Financial Year (Apr - Mar), 1985","Total(Cooperatives,State Governments,RRBs,SCBs)",,7159,16234
+India,"Financial Year (Apr - Mar), 1984",Cooperatives,,3154,6367
+India,"Financial Year (Apr - Mar), 1984",RRBs,,310,696
+India,"Financial Year (Apr - Mar), 1984",SCBs,,2461,6613
+India,"Financial Year (Apr - Mar), 1984",State Governments,,241,
+India,"Financial Year (Apr - Mar), 1984","Total(Cooperatives,State Governments,RRBs,SCBs)",,6166,13676
+India,"Financial Year (Apr - Mar), 1983",Cooperatives,,2938,5734
+India,"Financial Year (Apr - Mar), 1983",RRBs,,263,509
+India,"Financial Year (Apr - Mar), 1983",SCBs,,1858,5280
+India,"Financial Year (Apr - Mar), 1983",State Governments,,185,
+India,"Financial Year (Apr - Mar), 1983","Total(Cooperatives,State Governments,RRBs,SCBs)",,5244,11523
+India,"Financial Year (Apr - Mar), 1982",Cooperatives,,2717,5155
+India,"Financial Year (Apr - Mar), 1982",RRBs,,222,382
+India,"Financial Year (Apr - Mar), 1982",SCBs,,1225,4143
+India,"Financial Year (Apr - Mar), 1982",State Governments,,188,
+India,"Financial Year (Apr - Mar), 1982","Total(Cooperatives,State Governments,RRBs,SCBs)",,4352,9680
+India,"Financial Year (Apr - Mar), 1981",Cooperatives,,2479,4821
+India,"Financial Year (Apr - Mar), 1981",RRBs,,168,273
+India,"Financial Year (Apr - Mar), 1981",SCBs,,1496,3541
+India,"Financial Year (Apr - Mar), 1981",State Governments,,153,
+India,"Financial Year (Apr - Mar), 1981","Total(Cooperatives,State Governments,RRBs,SCBs)",,4296,8635
+India,"Financial Year (Apr - Mar), 1980",Cooperatives,,2028,4315
+India,"Financial Year (Apr - Mar), 1980",RRBs,,,180
+India,"Financial Year (Apr - Mar), 1980",SCBs,,1263,3043
+India,"Financial Year (Apr - Mar), 1980",State Governments,,144,
+India,"Financial Year (Apr - Mar), 1980","Total(Cooperatives,State Governments,RRBs,SCBs)",,3435,7538
+India,"Financial Year (Apr - Mar), 1979",Cooperatives,,1821,3850
+India,"Financial Year (Apr - Mar), 1979",RRBs,,,168
+India,"Financial Year (Apr - Mar), 1979",SCBs,,974,2364
+India,"Financial Year (Apr - Mar), 1979",State Governments,,132,
+India,"Financial Year (Apr - Mar), 1979","Total(Cooperatives,State Governments,RRBs,SCBs)",,2927,6382
+India,"Financial Year (Apr - Mar), 1978",Cooperatives,,1621,3383
+India,"Financial Year (Apr - Mar), 1978",RRBs,,101,
+India,"Financial Year (Apr - Mar), 1978",SCBs,,800,1825
+India,"Financial Year (Apr - Mar), 1978",State Governments,,119,
+India,"Financial Year (Apr - Mar), 1978","Total(Cooperatives,State Governments,RRBs,SCBs)",,2641,5208
+India,"Financial Year (Apr - Mar), 1977",Cooperatives,,1444,3074
+India,"Financial Year (Apr - Mar), 1977",RRBs,,44,
+India,"Financial Year (Apr - Mar), 1977",SCBs,,569,1340
+India,"Financial Year (Apr - Mar), 1977",State Governments,,98,
+India,"Financial Year (Apr - Mar), 1977","Total(Cooperatives,State Governments,RRBs,SCBs)",,2155,4414
+India,"Financial Year (Apr - Mar), 1976",Cooperatives,,1430,2796
+India,"Financial Year (Apr - Mar), 1976",RRBs,,16,
+India,"Financial Year (Apr - Mar), 1976",SCBs,,508,1031
+India,"Financial Year (Apr - Mar), 1976",State Governments,,82,
+India,"Financial Year (Apr - Mar), 1976","Total(Cooperatives,State Governments,RRBs,SCBs)",,2036,3827
+India,"Financial Year (Apr - Mar), 1975",Cooperatives,,1187,2357
+India,"Financial Year (Apr - Mar), 1975",RRBs,,2,
+India,"Financial Year (Apr - Mar), 1975",SCBs,,405,790
+India,"Financial Year (Apr - Mar), 1975",State Governments,,82,
+India,"Financial Year (Apr - Mar), 1975","Total(Cooperatives,State Governments,RRBs,SCBs)",,1676,3147
+India,"Financial Year (Apr - Mar), 1974",Cooperatives,,1039,2165
+India,"Financial Year (Apr - Mar), 1974",RRBs,,,
+India,"Financial Year (Apr - Mar), 1974",SCBs,,274,564
+India,"Financial Year (Apr - Mar), 1974",State Governments,,78,
+India,"Financial Year (Apr - Mar), 1974","Total(Cooperatives,State Governments,RRBs,SCBs)",,1391,2729
+India,"Financial Year (Apr - Mar), 1973",Cooperatives,,877,1970
+India,"Financial Year (Apr - Mar), 1973",RRBs,,,
+India,"Financial Year (Apr - Mar), 1973",SCBs,,219,436
+India,"Financial Year (Apr - Mar), 1973",State Governments,,91,
+India,"Financial Year (Apr - Mar), 1973","Total(Cooperatives,State Governments,RRBs,SCBs)",,1187,2406
+India,"Financial Year (Apr - Mar), 1972",Cooperatives,,958,1837
+India,"Financial Year (Apr - Mar), 1972",RRBs,,,
+India,"Financial Year (Apr - Mar), 1972",SCBs,,21,342
+India,"Financial Year (Apr - Mar), 1972",State Governments,,177,
+India,"Financial Year (Apr - Mar), 1972","Total(Cooperatives,State Governments,RRBs,SCBs)",,1156,2179
+India,"Financial Year (Apr - Mar), 1971",Cooperatives,,769,1598
+India,"Financial Year (Apr - Mar), 1971",RRBs,,,
+India,"Financial Year (Apr - Mar), 1971",SCBs,,14,268
+India,"Financial Year (Apr - Mar), 1971",State Governments,,99,
+India,"Financial Year (Apr - Mar), 1971","Total(Cooperatives,State Governments,RRBs,SCBs)",,882,1866
+India,"Financial Year (Apr - Mar), 1970",Cooperatives,,744,
+India,"Financial Year (Apr - Mar), 1970",RRBs,,,
+India,"Financial Year (Apr - Mar), 1970",SCBs,,,
+India,"Financial Year (Apr - Mar), 1970",State Governments,,74,
+India,"Financial Year (Apr - Mar), 1970","Total(Cooperatives,State Governments,RRBs,SCBs)",,818,0
